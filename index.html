@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex | PokéAPI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <span class="icone-pokebola" aria-hidden="true">◉</span>
+      <p class="etiqueta">CONSULTA POKÉMON</p>
+      <h1>Minha Pokédex</h1>
+      <p class="subtitulo">Digite o nome ou número de um Pokémon para descobrir mais sobre ele.</p>
+    </header>
+
+    <form id="form-pokemon" class="busca">
+      <label for="nome-pokemon">Nome ou número do Pokémon</label>
+      <div class="campo-busca">
+        <input id="nome-pokemon" type="text" placeholder="Ex.: pikachu ou 25" autocomplete="off" required>
+        <button type="submit" id="botao-buscar">Buscar</button>
+      </div>
+    </form>
+
+    <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+    <section id="resultado" class="resultado" aria-live="polite"></section>
+
+    <footer>Dados fornecidos pela <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer">PokéAPI</a>.</footer>
+  </main>
+</body>
+</html>

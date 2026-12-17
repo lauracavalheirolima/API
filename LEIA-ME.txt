@@ -1,0 +1,34 @@
+PROJETO: POKEDEX COM POKEAPI
+
+COMO EXECUTAR
+1. Extraia todos os arquivos do ZIP para uma pasta.
+2. Abra o arquivo index.html em um navegador.
+3. Digite o nome de um Pokémon (ex.: pikachu, charizard) ou seu número (ex.: 25).
+4. Clique em Buscar.
+
+É necessário estar conectado à internet para consultar a PokéAPI e carregar as imagens.
+
+ARQUIVOS
+- index.html: estrutura da página e formulário de pesquisa.
+- style.css: aparência e layout responsivo.
+- script.js: evento do formulário, requisição fetch, tratamento de erros e exibição dos dados.
+
+COMO O FETCH FUNCIONA
+A aplicação consulta:
+https://pokeapi.co/api/v2/pokemon/NOME-OU-ID
+
+A função fetch() realiza a requisição. Em seguida, response.ok verifica se a consulta foi bem-sucedida e response.json() converte a resposta para um objeto JavaScript.
+
+INFORMAÇÕES EXIBIDAS
+- Nome e número
+- Imagem oficial
+- Tipos
+- Altura e peso
+- Experiência base
+- Quantidade e nomes das habilidades
+
+TECNOLOGIAS
+HTML5, CSS3 e JavaScript (fetch, async/await).
+
+API
+https://pokeapi.co/
